@@ -1114,7 +1114,7 @@ export const ChatView = observer(
             ]}>
             <KeyboardStickyView offset={{closed: 0, opened: insets.bottom}}>
               <TouchableOpacity
-                style={.scrollToBottomButton}
+                style={styles.scrollToBottomButton}
                 onPress={scrollToBottom}>
                 <Icon
                   name="chevron-down"
