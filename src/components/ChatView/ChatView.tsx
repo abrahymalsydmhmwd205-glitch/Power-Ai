@@ -1070,7 +1070,7 @@ export const ChatView = observer(
               ListHeaderComponent={renderListHeaderComponent}
               maxToRenderPerBatch={6}
               onEndReachedThreshold={0.75}
-              style={[.flatList, {marginBottom: bottomComponentHeight}]}
+              style={[styles.flatList, {marginBottom: bottomComponentHeight}]}
               showsVerticalScrollIndicator={false}
               onScroll={handleScroll}
               {...unwrap(flatListProps)}
